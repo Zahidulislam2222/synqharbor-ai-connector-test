@@ -2,4 +2,4 @@
 
 
 def apply_discount(cents, percent):
-    raise NotImplementedError
+    return cents * (100 - percent) // 100
